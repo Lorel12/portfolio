@@ -159,6 +159,14 @@ export const elearningModules = [
     file: "attestation.pdf",
     preview: "attestation-preview.jpg",
   },
+  {
+    id: "cybersecurity",
+    title: "La cybersécurité au quotidien",
+    provider: "hucency - Human centered cybersecurity",
+    duration: "15 min",
+    file: "attestation_cybersecu.pdf",
+    preview: "cybersecu.png",
+  },
 ];
 
 export const skills = [
