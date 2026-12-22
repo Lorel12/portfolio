@@ -225,7 +225,7 @@ export const englishExperiences = [
     period: "March – August 2026",
     title: "AI Engineering Intern, Valione Services",
     place: "Yaounde, Cameroon",
-    text: "Contributed to the AI agent architecture and the interface of Zelynto, a Microsoft 365 management and audit application: real-time chat, conversation history search and audit dashboards.",
+    text: "Contributed to the AI agent architecture and the interface of an application, a Microsoft 365 management and audit application: real-time chat, conversation history search and audit dashboards.",
     tags: ["AI agents", "React", "TypeScript", "SSE"],
   },
   {

@@ -41,7 +41,7 @@ export const experiences = [
     period: "Mars - août 2026",
     title: "Stagiaire ingénieure IA, Valione Services",
     place: "Yaoundé, Cameroun",
-    text: "Contribution aux architectures d'agents IA et à l'interface de Zelynto, une application de gestion et d'audit Microsoft 365 : chat en temps réel, recherche dans l'historique et tableaux de bord d'audit.",
+    text: "Contribution aux architectures d'agents IA et à l'interface d'une application, une application de gestion et d'audit Microsoft 365 : chat en temps réel, recherche dans l'historique et tableaux de bord d'audit.",
     tags: ["Agents IA", "React", "TypeScript", "SSE"],
   },
   {
@@ -69,12 +69,12 @@ export const experiences = [
 
 export const projects = [
   {
-    title: "Zelynto",
+    title: "Valione Services - Agents IA",
     context: "Stage, Valione Services",
     text: "Application de gestion et d'audit Microsoft 365 intégrant des agents IA. Interface conversationnelle en temps réel avec recherche dans l'historique, et tableau de bord d'audit.",
     tags: ["React", "TypeScript", "Microsoft Graph", "SSE"],
     categories: ["ia", "web"],
-    image: img("zelynto.png"),
+    image: img("valione.png"),
     link: "",
   },
   {
